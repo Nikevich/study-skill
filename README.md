@@ -114,7 +114,6 @@ Codex и OpenCode также могут автоматически активи�
 
 ## Документация
 
-- [Требования к оформлению отчетов](report-formatting/references/report-formatting.md)
 - [Инструкции скила](report-formatting/SKILL.md)
 - [Официальная документация Codex Skills](https://developers.openai.com/codex/skills)
 - [Официальная документация OpenCode Skills](https://opencode.ai/docs/skills/)
